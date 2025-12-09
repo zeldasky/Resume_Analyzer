@@ -1,0 +1,8 @@
+pdf2image
+pillow
+pytesseract
+PyPDF2==3.0.1
+pandas==2.2.0
+openpyxl==3.1.2
+anthropic==0.18.1
+requests
